@@ -24,7 +24,7 @@
 .acab-chapado .ceu { inset: 0; background: linear-gradient(#fbe9dc, #f6d3bd 70%); }
 .acab-chapado .sol { width: calc(var(--u) * 16); height: calc(var(--u) * 16); border-radius: 50%; background: #e2674a; right: calc(var(--u) * 12); top: calc(var(--u) * 14); }
 .acab-chapado svg.desenho *:not([fill="none"]):not(g):not(svg) { stroke: none !important; }
-.acab-chapado svg.desenho [fill="none"] { stroke: #2b3245 !important; }
+.acab-chapado svg.desenho [fill="none"]:not([stroke]) { stroke: #2b3245 !important; }
 .acab-chapado .legenda { font-family: "Fredoka", var(--f-texto); font-weight: 700; letter-spacing: 0; }
 
 /* ---------------- 2. pixel art */
@@ -53,7 +53,7 @@
 .acab-recorte .textura { inset: 0; opacity: .5; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/><feColorMatrix values='0 0 0 0 .4 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .18 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>"); }
 .acab-recorte .sol { width: calc(var(--u) * 15); height: calc(var(--u) * 15); border-radius: 50%; background: #f4c84a; right: calc(var(--u) * 12); top: calc(var(--u) * 13); box-shadow: 5px 8px 0 rgba(59,42,20,.25); }
 .acab-recorte svg.desenho *:not([fill="none"]):not(g):not(svg) { stroke: none !important; }
-.acab-recorte svg.desenho [fill="none"] { stroke: #3a2716 !important; stroke-width: 7 !important; }
+.acab-recorte svg.desenho [fill="none"]:not([stroke]) { stroke: #3a2716 !important; } .acab-recorte svg.desenho [fill="none"] { stroke-width: 7 !important; }
 .acab-recorte .legenda { font-family: "Fredoka", var(--f-texto); font-weight: 700; letter-spacing: 0; }
 .acab-recorte .painel { border: none; box-shadow: 5px 8px 0 rgba(59,42,20,.25); }
 
